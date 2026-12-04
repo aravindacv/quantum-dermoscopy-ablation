@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "quantum-dermoscopy-ablation: controlled ablations of variational and kernel quantum classifiers for dermoscopic lesion classification"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/aravindacv/quantum-dermoscopy-ablation"
+authors:
+  - family-names: "C V"
+    given-names: "Aravinda"
+    orcid: "https://orcid.org/0000-0003-4588-4105"
+    affiliation: "Coventry University Kazakhstan"
+  - family-names: "Raja"
+    given-names: "Kiran Bylappa"
+    affiliation: "Norwegian University of Science and Technology"
+  - family-names: "K R"
+    given-names: "Udaya Kumara Reddy"
+    affiliation: "Dayananda Sagar University"
+  - family-names: "B C"
+    given-names: "Arjun"
+    affiliation: "Malnad College of Engineering"
+keywords:
+  - quantum machine learning
+  - variational quantum circuits
+  - quantum kernels
+  - entanglement
+  - dermoscopy
