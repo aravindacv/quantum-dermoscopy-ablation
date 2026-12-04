@@ -25,3 +25,16 @@ keywords:
   - quantum kernels
   - entanglement
   - dermoscopy
+references:
+  - type: data
+    title: "Data for: controlled ablations of variational and kernel quantum classifiers for dermoscopic lesion classification"
+    doi: "10.5281/zenodo.24826806"
+    authors:
+      - family-names: "C V"
+        given-names: "Aravinda"
+      - family-names: "Raja"
+        given-names: "Kiran Bylappa"
+      - family-names: "K R"
+        given-names: "Udaya Kumara Reddy"
+      - family-names: "B C"
+        given-names: "Arjun"
