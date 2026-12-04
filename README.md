@@ -27,7 +27,7 @@ python -m pytest -q tests       # 9 tests, a few seconds
 
 ## Data
 
-Download the data archive from Zenodo, https://doi.org/10.5281/zenodo.24826806, and unpack it so that
+Download the data archive from Zenodo, # Data archive (Zenodo, https://doi.org/10.5281/zenodo.24826806), and unpack it so that
 `data/effb3_features.npz` exists. It holds the
 extracted features, the per-run predictions of the sweep and `sweep.csv`; see `data/README.md`.
 The images themselves are not redistributed. MILK10k is available from the ISIC Archive
