@@ -1,4 +1,4 @@
-# Data archive (Zenodo)
+# Data archive (Zenodo, https://doi.org/10.5281/zenodo.24826806)
 
 Unpack the archive here so that `data/effb3_features.npz` exists.
 
